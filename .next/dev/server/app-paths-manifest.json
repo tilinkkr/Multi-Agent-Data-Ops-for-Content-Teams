@@ -1,0 +1,9 @@
+{
+  "/api/generate/route": "app/api/generate/route.js",
+  "/api/logs/latest/route": "app/api/logs/latest/route.js",
+  "/api/metrics/route": "app/api/metrics/route.js",
+  "/api/runs/route": "app/api/runs/route.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/runs/[run_id]/page": "app/runs/[run_id]/page.js",
+  "/runs/page": "app/runs/page.js"
+}

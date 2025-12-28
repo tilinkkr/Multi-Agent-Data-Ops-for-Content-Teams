@@ -25,7 +25,10 @@ export function factCheckerAgent(
             trimmed.startsWith("Hello") ||
             trimmed.startsWith("We believe") ||
             trimmed.startsWith("As always") ||
-            trimmed.startsWith("Stay tuned")
+            trimmed.startsWith("Stay tuned") ||
+            trimmed.startsWith("RAW_DRAFT:") ||
+            trimmed.startsWith("Allowed Facts:") ||
+            trimmed.startsWith("Corrections:")
         ) {
             continue;
         }

@@ -1,0 +1,509 @@
+[00:00:00.641] Server  WARN    ⚠ "Found lockfile missing swc dependencies," "patching..."
+[00:00:00.953] Server  LOG     It looks like you're trying to use TypeScript but do not have the required package(s) installed.
+Installing dependencies
+
+If you are not trying to use TypeScript, please remove the tsconfig.json file from your package root (and any TypeScript files in your app and pages directories).
+
+[00:00:01.205] Server  LOG     
+[00:00:01.206] Server  LOG     Installing devDependencies (npm):
+[00:00:01.206] Server  LOG     - typescript
+[00:00:01.206] Server  LOG     - @types/react
+[00:00:01.207] Server  LOG     
+[00:00:01.755] Server  WARN    ⚠ Lockfile was successfully patched, please run "npm install" to ensure @next/swc dependencies are downloaded
+[00:00:07.375] Server  LOG     
+[00:00:07.530] Server  LOG     ✓ Ready in 7.2s
+[00:00:23.865] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:32.702] Server  LOG     [Antigravity] Starting Run: ab0a4c34-e2c9-4511-b87b-d9855c3301c6
+[00:00:32.703] Server  LOG     [Antigravity] Received PRD
+[00:00:32.704] Server  LOG     [Antigravity] Researcher completed
+[00:00:35.078] Server  LOG     [Antigravity] Draft verified
+[00:00:35.079] Server  LOG     [Antigravity] Style-Polisher completed
+[00:00:35.313] Server  LOG     [Antigravity] Runs metrics saved
+[00:02:29.816] Server  LOG     ✓ Compiled in 25ms
+[00:02:36.211] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:42.046] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:03.806] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:05.064] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:05.910] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:06.550] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:13.662] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:14.812] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:15.544] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:15.871] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:29.803] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:30.601] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:30.888] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:31.246] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:31.626] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:31.916] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:32.271] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:32.948] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:56.233] Server  ERROR   ⨯ ./app/dashboard/page.tsx:4:1
+Module not found: Can't resolve './dashboard.css'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import "./dashboard.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | function summarize(agent: string, input: string) {
+  7 |     if (agent === "researcher") return "Extracted facts from PRD";
+
+
+
+Import traces:
+  Client Component Browser:
+    ./app/dashboard/page.tsx [Client Component Browser]
+    ./app/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/dashboard/page.tsx [Client Component SSR]
+    ./app/dashboard/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:56.236] Server  ERROR   ⨯ ./app/dashboard/page.tsx:4:1
+Module not found: Can't resolve './dashboard.css'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import "./dashboard.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | function summarize(agent: string, input: string) {
+  7 |     if (agent === "researcher") return "Extracted facts from PRD";
+
+
+
+Import traces:
+  Client Component Browser:
+    ./app/dashboard/page.tsx [Client Component Browser]
+    ./app/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/dashboard/page.tsx [Client Component SSR]
+    ./app/dashboard/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:56.238] Server  ERROR   ⨯ ./app/dashboard/page.tsx:4:1
+Module not found: Can't resolve './dashboard.css'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import "./dashboard.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | function summarize(agent: string, input: string) {
+  7 |     if (agent === "researcher") return "Extracted facts from PRD";
+
+
+
+Import traces:
+  Client Component Browser:
+    ./app/dashboard/page.tsx [Client Component Browser]
+    ./app/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/dashboard/page.tsx [Client Component SSR]
+    ./app/dashboard/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:56.240] Server  ERROR   ⨯ ./app/dashboard/page.tsx:4:1
+Module not found: Can't resolve './dashboard.css'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import "./dashboard.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | function summarize(agent: string, input: string) {
+  7 |     if (agent === "researcher") return "Extracted facts from PRD";
+
+
+
+Import traces:
+  Client Component Browser:
+    ./app/dashboard/page.tsx [Client Component Browser]
+    ./app/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/dashboard/page.tsx [Client Component SSR]
+    ./app/dashboard/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:56.242] Server  ERROR   ⨯ ./app/dashboard/page.tsx:4:1
+Module not found: Can't resolve './dashboard.css'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import "./dashboard.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | function summarize(agent: string, input: string) {
+  7 |     if (agent === "researcher") return "Extracted facts from PRD";
+
+
+
+Import traces:
+  Client Component Browser:
+    ./app/dashboard/page.tsx [Client Component Browser]
+    ./app/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/dashboard/page.tsx [Client Component SSR]
+    ./app/dashboard/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:56.244] Server  ERROR   ⨯ ./app/dashboard/page.tsx:4:1
+Module not found: Can't resolve './dashboard.css'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import "./dashboard.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | function summarize(agent: string, input: string) {
+  7 |     if (agent === "researcher") return "Extracted facts from PRD";
+
+
+
+Import traces:
+  Client Component Browser:
+    ./app/dashboard/page.tsx [Client Component Browser]
+    ./app/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/dashboard/page.tsx [Client Component SSR]
+    ./app/dashboard/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:56.267] Server  LOG     ✓ Compiled in 27ms
+[00:04:57.352] Browser ERROR   ./app/dashboard/page.tsx:4:1
+Module not found: Can't resolve './dashboard.css'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import "./dashboard.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | function summarize(agent: string, input: string) {
+  7 |     if (agent === "researcher") return "Extracted facts from PRD";
+
+Import traces:
+  Client Component Browser:
+    ./app/dashboard/page.tsx [Client Component Browser]
+    ./app/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/dashboard/page.tsx [Client Component SSR]
+    ./app/dashboard/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:05:02.270] Server  ERROR   ⨯ ./app/dashboard/page.tsx:4:1
+Module not found: Can't resolve './dashboard.css'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import "./dashboard.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | function summarize(agent: string, input: string) {
+  7 |     if (agent === "researcher") return "Extracted facts from PRD";
+
+
+
+Import traces:
+  Client Component Browser:
+    ./app/dashboard/page.tsx [Client Component Browser]
+    ./app/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/dashboard/page.tsx [Client Component SSR]
+    ./app/dashboard/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:02.272] Server  ERROR   ⨯ ./app/dashboard/page.tsx:4:1
+Module not found: Can't resolve './dashboard.css'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import "./dashboard.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | function summarize(agent: string, input: string) {
+  7 |     if (agent === "researcher") return "Extracted facts from PRD";
+
+
+
+Import traces:
+  Client Component Browser:
+    ./app/dashboard/page.tsx [Client Component Browser]
+    ./app/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/dashboard/page.tsx [Client Component SSR]
+    ./app/dashboard/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:02.273] Server  ERROR   ⨯ ./app/dashboard/page.tsx:4:1
+Module not found: Can't resolve './dashboard.css'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import "./dashboard.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | function summarize(agent: string, input: string) {
+  7 |     if (agent === "researcher") return "Extracted facts from PRD";
+
+
+
+Import traces:
+  Client Component Browser:
+    ./app/dashboard/page.tsx [Client Component Browser]
+    ./app/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/dashboard/page.tsx [Client Component SSR]
+    ./app/dashboard/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:02.274] Server  ERROR   ⨯ ./app/dashboard/page.tsx:4:1
+Module not found: Can't resolve './dashboard.css'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import "./dashboard.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | function summarize(agent: string, input: string) {
+  7 |     if (agent === "researcher") return "Extracted facts from PRD";
+
+
+
+Import traces:
+  Client Component Browser:
+    ./app/dashboard/page.tsx [Client Component Browser]
+    ./app/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/dashboard/page.tsx [Client Component SSR]
+    ./app/dashboard/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:02.311] Server  LOG     ✓ Compiled in 6ms
+[00:05:03.348] Browser ERROR   ./app/dashboard/page.tsx:4:1
+Module not found: Can't resolve './dashboard.css'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import "./dashboard.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | function summarize(agent: string, input: string) {
+  7 |     if (agent === "researcher") return "Extracted facts from PRD";
+
+Import traces:
+  Client Component Browser:
+    ./app/dashboard/page.tsx [Client Component Browser]
+    ./app/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/dashboard/page.tsx [Client Component SSR]
+    ./app/dashboard/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:05:12.874] Server  ERROR   ⨯ ./app/dashboard/page.tsx:4:1
+Module not found: Can't resolve './dashboard.css'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import "./dashboard.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | function summarize(agent: string, input: string) {
+  7 |     if (agent === "researcher") return "Extracted facts from PRD";
+
+
+
+Import traces:
+  Client Component Browser:
+    ./app/dashboard/page.tsx [Client Component Browser]
+    ./app/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/dashboard/page.tsx [Client Component SSR]
+    ./app/dashboard/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:13.124] Browser ERROR   ./app/dashboard/page.tsx:4:1
+Module not found: Can't resolve './dashboard.css'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import "./dashboard.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | function summarize(agent: string, input: string) {
+  7 |     if (agent === "researcher") return "Extracted facts from PRD";
+
+Import traces:
+  Client Component Browser:
+    ./app/dashboard/page.tsx [Client Component Browser]
+    ./app/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/dashboard/page.tsx [Client Component SSR]
+    ./app/dashboard/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:05:13.318] Browser ERROR   uncaughtError: Error: ./app/dashboard/page.tsx:4:1
+Module not found: Can't resolve './dashboard.css'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import "./dashboard.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | function summarize(agent: string, input: string) {
+  7 |     if (agent === "researcher") return "Extracted facts from PRD";
+
+
+
+Import traces:
+  Client Component Browser:
+    ./app/dashboard/page.tsx [Client Component Browser]
+    ./app/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/dashboard/page.tsx [Client Component SSR]
+    ./app/dashboard/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:13.510] Browser ERROR   ./app/dashboard/page.tsx:4:1
+Module not found: Can't resolve './dashboard.css'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import "./dashboard.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | function summarize(agent: string, input: string) {
+  7 |     if (agent === "researcher") return "Extracted facts from PRD";
+
+Import traces:
+  Client Component Browser:
+    ./app/dashboard/page.tsx [Client Component Browser]
+    ./app/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/dashboard/page.tsx [Client Component SSR]
+    ./app/dashboard/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:05:13.510] Browser ERROR   ./app/dashboard/page.tsx:4:1
+Module not found: Can't resolve './dashboard.css'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import "./dashboard.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | function summarize(agent: string, input: string) {
+  7 |     if (agent === "researcher") return "Extracted facts from PRD";
+
+Import traces:
+  Client Component Browser:
+    ./app/dashboard/page.tsx [Client Component Browser]
+    ./app/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/dashboard/page.tsx [Client Component SSR]
+    ./app/dashboard/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:07:15.350] Browser ERROR   ./app/dashboard/page.tsx:4:1
+Module not found: Can't resolve './dashboard.css'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import "./dashboard.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | function summarize(agent: string, input: string) {
+  7 |     if (agent === "researcher") return "Extracted facts from PRD";
+
+Import traces:
+  Client Component Browser:
+    ./app/dashboard/page.tsx [Client Component Browser]
+    ./app/dashboard/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/dashboard/page.tsx [Client Component SSR]
+    ./app/dashboard/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:07:21.538] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:56.422] Server  LOG     [Antigravity] Starting Run: 3f59f8c8-0c3c-406a-aa03-be6af639bdc6
+[00:07:56.423] Server  LOG     [Antigravity] Received PRD
+[00:07:56.423] Server  LOG     [Antigravity] Researcher completed
+[00:07:58.415] Server  LOG     [Antigravity] Draft verified
+[00:07:58.416] Server  LOG     [Antigravity] Style-Polisher completed
+[00:07:58.623] Server  LOG     [Antigravity] Runs metrics saved
+[00:10:18.404] Server  LOG     ✓ Compiled in 8ms
+[00:10:26.621] Server  LOG     ✓ Compiled in 10ms
+[00:12:35.518] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:42.517] Server  LOG     [Antigravity] Starting Run: 65f06043-9a55-4235-8bd6-ae62dfaf1b37
+[00:12:42.520] Server  LOG     [Antigravity] Received PRD
+[00:12:42.521] Server  LOG     [Antigravity] Researcher completed
+[00:12:45.249] Server  LOG     [Antigravity] Draft verified
+[00:12:45.250] Server  LOG     [Antigravity] Style-Polisher completed
+[00:12:45.406] Server  LOG     [Antigravity] Runs metrics saved
+[00:12:47.894] Server  LOG     ✓ Compiled in 22ms
+[00:12:53.644] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:59.599] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:40.284] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:45.824] Server  LOG     [Antigravity] Starting Run: f03949ab-e4e7-4b5c-8ec2-eb790e814abc
+[00:14:45.824] Server  LOG     [Antigravity] Received PRD
+[00:14:45.824] Server  LOG     [Antigravity] Researcher completed
+[00:14:47.451] Server  LOG     [Antigravity] Draft verified
+[00:14:47.452] Server  LOG     [Antigravity] Style-Polisher completed
+[00:14:47.599] Server  LOG     [Antigravity] Runs metrics saved
+[00:14:59.023] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:15:02.962] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:15:40.126] Server  LOG     [Antigravity] Starting Run: 0dd8108a-d4b2-4755-8edb-0fdffbc21a64
+[00:15:40.129] Server  LOG     [Antigravity] Received PRD
+[00:15:40.131] Server  LOG     [Antigravity] Researcher completed
+[00:15:42.338] Server  LOG     [Antigravity] Rewrite attempt 1
+[00:15:46.168] Server  LOG     [Antigravity] Draft verified
+[00:15:46.169] Server  LOG     [Antigravity] Style-Polisher completed
+[00:15:46.415] Server  LOG     [Antigravity] Runs metrics saved
+[00:17:06.451] Server  LOG     [Antigravity] Starting Run: c1c3754d-61cf-4bde-8704-9b34777bcd2f
+[00:17:06.452] Server  LOG     [Antigravity] Received PRD
+[00:17:06.453] Server  LOG     [Antigravity] Researcher completed
+[00:17:15.796] Server  LOG     [Antigravity] Rewrite attempt 1
+[00:17:23.024] Server  LOG     [Antigravity] Rewrite attempt 2
+[00:17:31.399] Server  LOG     [Antigravity] Draft failed verification
+[00:17:47.565] Server  LOG     [Antigravity] Starting Run: 47fb45bd-4ddf-4076-9338-af8ea70f0c36
+[00:17:47.566] Server  LOG     [Antigravity] Received PRD
+[00:17:47.566] Server  LOG     [Antigravity] Researcher completed
+[00:17:56.260] Server  LOG     [Antigravity] Rewrite attempt 1
+[00:18:04.438] Server  LOG     [Antigravity] Draft verified
+[00:18:04.439] Server  LOG     [Antigravity] Style-Polisher completed
+[00:18:04.599] Server  LOG     [Antigravity] Runs metrics saved
+[00:20:36.830] Server  LOG     [Antigravity] Starting Run: 04070ae7-9c25-4613-bcc1-4003bcd723dc
+[00:20:36.831] Server  LOG     [Antigravity] Received PRD
+[00:20:36.832] Server  LOG     [Antigravity] Researcher completed
+[00:20:43.401] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:20:44.982] Server  LOG     [Antigravity] Rewrite attempt 1
+[00:20:45.792] Server  ERROR   API Error: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent: [429 Too Many Requests] You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 58.74626517s. [{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.5-flash"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"58s"}]
+[00:20:53.742] Browser ERROR   A param property was accessed directly with `params.run_id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:20:53.742] Browser ERROR   A param property was accessed directly with `params.run_id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:20:59.658] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold

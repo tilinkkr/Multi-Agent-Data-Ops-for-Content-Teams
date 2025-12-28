@@ -1,40 +1,39 @@
+import { GoogleGenerativeAI } from "@google/generative-ai";
+
+const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY!);
+
 /**
- * Writer Agent Function
- * 
- * Goal: Create a blog draft from a PRD.
- * Constraints: No research, No styling, No fact checking.
+ * Writer Agent (Gemini-powered, factual only)
  */
-
-export function writerAgent(
-  prd: string,
+export async function writerAgent(
+  factsText: string,
   feedback?: string[]
-): string {
-  // Feedback handling
-  const feedbackSection = feedback && feedback.length > 0
-    ? `\n\nCorrections Required:\n${feedback.join("\n")}\n\nIMPORTANT: 
-Remove unsupported text and rewrite using ONLY allowed facts.\n`
-    : "";
+): Promise<string> {
 
-  // Simple heuristic: Use the first line as a potential topic/title source
-  const prdLines = prd.trim().split('\n');
-  const topic = prdLines.length > 0 ? prdLines[0].replace(/^#+\s*/, '') : 'New Update';
+  const feedbackSection =
+    feedback && feedback.length > 0
+      ? `Corrections required:\n${feedback.join("\n")}`
+      : "";
 
-  // Construct the blog draft
-  const blogDraft = `
-Title: Excited to Announce ${topic}
+  const prompt = `
+You are a factual content generator.
 
-Hello everyone,
+STRICT RULES:
+- Use ONLY the facts provided below
+- Do NOT add new information
+- Do NOT add greetings or conclusions
+- Output ONLY raw factual content
 
-We are thrilled to share some updates regarding ${topic}. Below are the details of what we are working on:
+FACTS:
+${factsText}
 
-${prd}
 ${feedbackSection}
-
-We believe these changes will add value and improve your experience. 
-As always, we prioritize shipping quickly and iterating based on your feedback.
-
-Stay tuned for more!
 `;
 
-  return blogDraft.trim();
+  const model = genAI.getGenerativeModel({ model: "gemini-flash-latest" });
+
+  const result = await model.generateContent(prompt);
+  const response = result.response.text();
+
+  return `RAW_DRAFT:\n${response.trim()}`;
 }
